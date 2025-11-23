@@ -1,0 +1,24 @@
+{
+  "name": "chatbot-api-server",
+  "version": "1.0.0",
+  "description": "Secure chatbot API server for register queries with Supabase Auth",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["chatbot", "supabase", "express", "llm"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
+

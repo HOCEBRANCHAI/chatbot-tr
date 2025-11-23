@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: chatbot-api
+    env: node
+    plan: free  # Change to 'starter' or 'standard' for production
+    buildCommand: cd server && npm install
+    startCommand: cd server && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      # Add these in Render Dashboard → Environment Variables:
+      # SUPABASE_URL
+      # SUPABASE_SERVICE_ROLE_KEY
+      # SUPABASE_ANON_KEY
+      # LLM_API_KEY
+      # LLM_API_URL (optional, defaults to OpenAI)
+      # LLM_MODEL (optional, defaults to gpt-4o-mini)
+      # FRONTEND_URL (your frontend URL for CORS)
+
